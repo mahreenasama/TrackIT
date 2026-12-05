@@ -98,22 +98,22 @@ Example:
   </tr>
   <tr>
     <td>
-      <img src="">
+      <img src="https://github.com/user-attachments/assets/20a1729e-f279-43a5-aa5d-b3b7c46707e2">
     </td>
     <td>
-      <img src="">
+      <img src="https://github.com/user-attachments/assets/c5cb9ae2-d8c9-4f32-834d-35de04b698d6">
     </td>
   </tr>
   <tr>
-    <td> <h2></h2> </td>
-    <td> <h2>Sign In</h2> </td>
+    <td> <h2>Dashboard</h2> </td>
+    <td> <h2>User Flows</h2> </td>
   </tr>
   <tr>
     <td>
-      <img src="">
+      <img src="https://github.com/user-attachments/assets/77b1643a-a33a-4104-8636-f25a151374d6">
     </td>
     <td>
-      <img src="">
+      <img src="https://github.com/user-attachments/assets/b8587ede-6fe2-467e-8fd2-dbb2784ec464">
     </td>
   </tr>
 </table>
