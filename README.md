@@ -121,10 +121,10 @@ Example:
   </tr>
   <tr>
     <td>
-      <img src="https://user-images.githubusercontent.com/79749919/234852317-478fde7d-e990-474e-b3d3-81db0c91f5cf.png">
+      <img src="">
     </td>
     <td>
-      <img src="https://user-images.githubusercontent.com/79749919/234852407-ec7d041e-c732-4570-99a2-17c875b44a7e.png">
+      <img src="">
     </td>
   </tr>
 </table>
