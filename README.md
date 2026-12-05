@@ -1,15 +1,4 @@
-
-## Screens
-![register](https://github.com/user-attachments/assets/7356e5e3-6bec-4e64-ab0e-ab0e50d8b40f)
-
-![login](https://github.com/user-attachments/assets/f63e7484-b40c-4aac-a92a-56ca583db1a5)
-
-![dashboard](https://github.com/user-attachments/assets/92543ab8-5aeb-427e-a68b-8a4dc301254b)
-
-![flows](https://github.com/user-attachments/assets/d573a113-69de-491f-aa55-116ef0a46e75)
-
-
-# TrackIT – Real-Time Website Analytics Tool
+# TrackIT - A Real-Time Website Analytics Tool
 
 TrackIT is a real-time web analytics platform that tracks and visualizes website visitor behavior, enabling administrators to monitor traffic, user activity, and engagement metrics live.
 
