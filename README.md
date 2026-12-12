@@ -1,6 +1,6 @@
 # TrackIT - A Real-Time Website Analytics Tool
 
-TrackIT is a real-time web analytics platform that tracks and visualizes website visitor behavior, enabling administrators to monitor traffic, user activity, and engagement metrics live.
+TrackIT is a real-time web analytics platform (developed using C# .NET) that tracks and visualizes website visitor behavior, enabling administrators to monitor traffic, user activity, and engagement metrics live.
 
 ---
 
